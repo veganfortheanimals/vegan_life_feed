@@ -5,8 +5,26 @@
 <link>https://github.com/veganfortheanimals/vegan_life_feed</link>
 <description>Vegan and ethics-minded men's lifestyle, fitness, style and gear, collected automatically.</description>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 09:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 15:00:00 +0000</lastBuildDate>
 <atom:link href="https://veganfortheanimals.github.io/vegan_life_feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>[Plant Based News] Cinnamon Brûlée French Toast With Berry Compote</title>
+<link>https://plantbasednews.org/veganrecipes/breakfast/cinnamon-brulee-french-toast/</link>
+<guid isPermaLink="false">d067fae9e0f96a04418cc6d4dfb95096b713be93</guid>
+<pubDate>Sat, 12 Dec 2026 15:00:00 +0000</pubDate>
+<description>Enjoy the crisp top and soft interior of this French toast recipe This article was written by Sam Jones on the PBN Website.
+
+Source: Plant Based News</description>
+</item>
+<item>
+<title>[Plant Based News] How To Make A Homemade Electrolyte Drink With Watermelon And Chia Seeds</title>
+<link>https://plantbasednews.org/lifestyle/food/how-to-make-homemade-electrolyte-drink/</link>
+<guid isPermaLink="false">983d0ab9cb818a0947939b7fdc4a7b0fa20a9404</guid>
+<pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+<description>Natural sweetness and whole food ingredients...? Cheers! This article was written by Editorial Team on the PBN Website.
+
+Source: Plant Based News</description>
+</item>
 <item>
 <title>[Plant Based News] You Can Put Vegan Bacon On Your Plant-Based Burger King In Germany</title>
 <link>https://plantbasednews.org/lifestyle/food/vegan-bacon-plant-based-burger-king/</link>
@@ -287,24 +305,6 @@ Source: Men's Journal</description>
 Source: Plant Based News</description>
 </item>
 <item>
-<title>[Plant Based News] Over A Third Of UK Christmas Diners Are Expecting A Vegan Or Veggie Guest This Year</title>
-<link>https://plantbasednews.org/lifestyle/food/uk-christmas-diners-expecting-vegan-guest/</link>
-<guid isPermaLink="false">f31b9c773f6682f934558604406181b644416f87</guid>
-<pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
-<description>Vegetarianism, veganism, and flexitarianism are increasingly normalized in the UK This article was written by Liam Pritchett on the PBN Website.
-
-Source: Plant Based News</description>
-</item>
-<item>
-<title>[Plant Based News] Shio Koji Tomato Soup With Fried Tofu</title>
-<link>https://plantbasednews.org/veganrecipes/dinner/shio-koji-tomato-soup/</link>
-<guid isPermaLink="false">d4a8c5768e919836ecd0f8cfc443a6ec4e66ebdd</guid>
-<pubDate>Sat, 05 Dec 2026 15:00:00 +0000</pubDate>
-<description>Who doesn't love a flavorful tomato soup paired with crisp fried tofu? This article was written by Alexander Gershberg on the PBN Website.
-
-Source: Plant Based News</description>
-</item>
-<item>
 <title>[Mic the Vegan (YouTube)] New AI Chatbot Nora Says She Would Eat Dogs</title>
 <link>https://www.youtube.com/watch?v=wc4Czmv9WaU</link>
 <guid isPermaLink="false">3877e0c5901be024017196e2560e954aca96ffe9</guid>
@@ -341,15 +341,6 @@ Source: Vegan Food &amp; Living</description>
 Source: Rich Roll (YouTube)</description>
 </item>
 <item>
-<title>[News: vegan athletes] He's 37, Has Never Eaten Meat, and Became the World's First Vegan IFBB Pro Bodybuilder. His Daily Plate Is Surprisingly Simple (No Tracking) - BoxLife Magazine</title>
-<link>https://news.google.com/rss/articles/CBMidkFVX3lxTFBWZUV3UEhDdjBSZkVOMXhrVmpnNkhDeXJDbl9nXzl3dnJ6UzdqSXdKemhrT1BNRXZ6ci1xa0h2eG82bGs2SE1YQkhCZS0yQVNZZjRLTExMUXUybHc5SzFnMzlFVlFIa0tmaTU5dDZjQkVHbnVsVnc?oc=5</link>
-<guid isPermaLink="false">1c613f41358933f8f27c307b36ee9ab6e3b5d217</guid>
-<pubDate>Thu, 03 Dec 2026 16:21:05 +0000</pubDate>
-<description>He's 37, Has Never Eaten Meat, and Became the World's First Vegan IFBB Pro Bodybuilder. His Daily Plate Is Surprisingly Simple (No Tracking) BoxLife Magazine
-
-Source: News: vegan athletes</description>
-</item>
-<item>
 <title>[NutritionFacts] How to Get the Benefit of Fasting During Chemotherapy… Without Actually Fasting</title>
 <link>https://nutritionfacts.org/blog/how-to-get-the-benefit-of-fasting-during-chemotherapywithout-actually-fasting/</link>
 <guid isPermaLink="false">aa9d35f58668da5b3948e43e28072938e5dc8861</guid>
@@ -366,6 +357,15 @@ Source: NutritionFacts</description>
 <description>With three festive centrepieces and eight trimmings, these chef-made meals save you from spending all of Christmas Day over a hot stove
 
 Source: Vegan Food &amp; Living</description>
+</item>
+<item>
+<title>[News: vegan athletes] He's 37, Has Never Eaten Meat, and Became the World's First Vegan IFBB Pro Bodybuilder. His Daily Plate Is Surprisingly Simple (No Tracking) - BoxLife Magazine</title>
+<link>https://news.google.com/rss/articles/CBMidkFVX3lxTFBWZUV3UEhDdjBSZkVOMXhrVmpnNkhDeXJDbl9nXzl3dnJ6UzdqSXdKemhrT1BNRXZ6ci1xa0h2eG82bGs2SE1YQkhCZS0yQVNZZjRLTExMUXUybHc5SzFnMzlFVlFIa0tmaTU5dDZjQkVHbnVsVnc?oc=5</link>
+<guid isPermaLink="false">1c613f41358933f8f27c307b36ee9ab6e3b5d217</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>He's 37, Has Never Eaten Meat, and Became the World's First Vegan IFBB Pro Bodybuilder. His Daily Plate Is Surprisingly Simple (No Tracking) BoxLife Magazine
+
+Source: News: vegan athletes</description>
 </item>
 <item>
 <title>[NutritionFacts] Can Fasting Make Chemotherapy More Tolerable?</title>
@@ -454,15 +454,6 @@ Source: Rich Roll (YouTube)</description>
 <guid isPermaLink="false">663f62763cf883992ed39c83feab3c261b870763</guid>
 <pubDate>Mon, 23 Nov 2026 15:00:25 +0000</pubDate>
 <description>Josh Kerr is the mile world-record holder, the 2023 world champion at 1500 meters, and a two-time Olympic medalist. We discuss the champion mindset, visualization, recovery, his rivalry with Jakob Ingebrigtsen, and more. READ MORE👉🏼http://bit.ly/richroll1028 ✌🏼🌱 – Rich This Episode Is Brought To You By… norda: Experience the ultimate in trail running innovation👉🏼https://bit.ly/NordaRRP TORRAS: Get
-
-Source: Rich Roll (YouTube)</description>
-</item>
-<item>
-<title>[Rich Roll (YouTube)] Running My First Marathon at 60 After Back Surgery</title>
-<link>https://www.youtube.com/watch?v=Gn-n7OHqOvQ</link>
-<guid isPermaLink="false">e788e8f8a653c4bba37e09925d8d0582322f11aa</guid>
-<pubDate>Sat, 21 Nov 2026 15:54:30 +0000</pubDate>
-<description>18 months ago I underwent spinal fusion surgery, a procedure my surgeon said would mean never running again. Despite my uncertainty, I set a goal to complete the NYC Marathon. In this film, I take you through my marathon experience supporting Cedric King, a double-amputee military veteran whose resilience offers a powerful perspective on what’s possible. Together, we explore what it means to overc
 
 Source: Rich Roll (YouTube)</description>
 </item>
